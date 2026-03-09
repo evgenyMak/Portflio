@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Евгений Мартынов</title>
+  </head>
+  <body>
+    <header class="header container">
+      <div class="content__container">
+        <h1 class="content__title">Приветствую</h1>
+        <p class="content__desc">
+          Меня зовут Евгений. Я - веб дизайнер и программист
+        </p>
+        <a href="https://vk.com/mak_squadd" class="btn call">Связаться в VK</a>
+      </div>
+      <nav class="nav">
+        <div class="nav__item">
+          <a href="#about" class="nav__item-link"></a>
+          <h1 class="nav__item-title">Обо мне</h1>
+          <p class="nav__item-desc">Основная информация обо мне</p>
+          <img src="./src/img/icons/about.png" alt="" class="nav__item-icon" />
+        </div>
+        <div class="nav__item">
+          <a href="#portfolio" class="nav__item-link"></a>
+          <h1 class="nav__item-title">Портфолио</h1>
+          <p class="nav__item-desc">Мои проекты и обзор на них</p>
+          <img
+            src="./src/img/icons/portfolio.png"
+            alt=""
+            class="nav__item-icon so-big"
+          />
+        </div>
+        <div class="nav__item">
+          <a href="#contacts" class="nav__item-link"></a>
+          <h1 class="nav__item-title">Контакты</h1>
+          <p class="nav__item-desc">Способы связи со мной</p>
+          <img
+            src="./src/img/icons/contacts.png"
+            alt=""
+            class="nav__item-icon"
+          />
+        </div>
+      </nav>
+    </header>
+    <main class="main container" id="about">
+      <h1 class="main__title">Обо мне</h1>
+      <div class="main__content">
+        <p class="main__desc">
+          Я разработчик, дизайнер и верстальщик <b>со стажем более двух лет</b
+          ><br /><br />
+          В моей компетенции разработка сайтов с полного нуля, поиск материалов,
+          разработка дизайна и верстка сайта<br /><br />
+          Готов подробно обсуждать с заказчиком его запросы, предлагать свои
+          варианты и делать правки до тех пор, пока сайт не будет идеален в
+          глазах заказчика
+        </p>
+        <div class="stack__container">
+          <div class="stack">
+            <h2 class="stack__title">Design</h2>
+            <ul class="stack__ul">
+              <li class="stack__item">Figma</li>
+              <li class="stack__item">Photoshop</li>
+              <li class="stack__item">Tilda</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h2 class="stack__title">Dev</h2>
+            <ul class="stack__ul">
+              <li class="stack__item">HTML/CSS/JS</li>
+              <li class="stack__item">Node.js/Express.js</li>
+              <li class="stack__item">Python/C++</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <section class="portfolio container" id="portfolio">
+      <h1 class="portfolio__title">Портфолио</h1>
+      <div class="portfolio__wall">
+        <div class="portfolio__item">
+          <a
+            href="https://evgenymak.github.io/GuitarLavka/"
+            class="portfolio__link"
+          ></a>
+          <img
+            src="./src/img/portfolio/1.png"
+            alt=""
+            class="portfolio__item-img"
+          />
+          <h2 class="portfolio__item-title">Гитарная лавка</h2>
+        </div>
+      </div>
+    </section>
+    <footer class="footer container" id="contacts">
+      <h1 class="footer__title">Контакты</h1>
+      <div class="main__content">
+        <p class="main__desc">Со мной можно связаться в</p>
+        <ul class="contacts">
+          <li>
+            <a href="https://t.me/Kyslysoo" aria-label="Telegram">
+              <svg
+                xmlns="http://www.w3.org"
+                viewBox="0 0 640 640"
+                class="messanger"
+              >
+                <path
+                  fill="rgb(0, 0, 0)"
+                  d="M320 72C183 72 72 183 72 320C72 457 183 568 320 568C457 568 568 457 568 320C568 183 457 72 320 72zM435 240.7C431.3 279.9 415.1 375.1 406.9 419C403.4 437.6 396.6 443.8 390 444.4C375.6 445.7 364.7 434.9 350.7 425.7C328.9 411.4 316.5 402.5 295.4 388.5C270.9 372.4 286.8 363.5 300.7 349C304.4 345.2 367.8 287.5 369 282.3C369.2 281.6 369.3 279.2 367.8 277.9C366.3 276.6 364.2 277.1 362.7 277.4C360.5 277.9 325.6 300.9 258.1 346.5C248.2 353.3 239.2 356.6 231.2 356.4C222.3 356.2 205.3 351.4 192.6 347.3C177.1 342.3 164.7 339.6 165.8 331C166.4 326.5 172.5 322 184.2 317.3C256.5 285.8 304.7 265 328.8 255C397.7 226.4 412 221.4 421.3 221.2C423.4 221.2 427.9 221.7 430.9 224.1C432.9 225.8 434.1 228.2 434.4 230.8C434.9 234 435 237.3 434.8 240.6z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://vk.com/mak_squadd" aria-label="Vk">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 640"
+                class="messanger"
+              >
+                <path
+                  fill="rgb(0, 0, 0)"
+                  d="M127.5 127.5C96 159 96 209.7 96 311L96 329C96 430.3 96 481 127.5 512.5C159 544 209.7 544 311 544L328.9 544C430.3 544 481 544 512.4 512.5C543.8 481 544 430.3 544 329L544 311.1C544 209.7 544 159 512.5 127.6C481 96.2 430.3 96 329 96L311 96C209.7 96 159 96 127.5 127.5zM171.6 232.3L222.7 232.3C224.4 317.8 262.1 354 292 361.5L292 232.3L340.2 232.3L340.2 306C369.7 302.8 400.7 269.2 411.1 232.3L459.3 232.3C455.4 251.5 447.5 269.6 436.2 285.6C424.9 301.6 410.5 315.1 393.7 325.2C412.4 334.5 428.9 347.6 442.1 363.7C455.3 379.8 465 398.6 470.4 418.7L417.4 418.7C412.5 401.2 402.6 385.6 388.8 373.7C375 361.8 358.1 354.3 340.1 352.1L340.1 418.7L334.3 418.7C232.2 418.7 174 348.7 171.5 232.2z"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

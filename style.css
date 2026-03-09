@@ -1,0 +1,290 @@
+@import url("https://fonts.googleapis.com");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.2s all;
+  scroll-behavior: smooth;
+}
+
+.container {
+  padding: var(--padding);
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn {
+  padding: 20px;
+  border: 2px solid #ade1ff;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  width: 20%;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+}
+
+/* Переменные */
+:root {
+  --grey-blue: #edf2fe;
+  --padding: 50px;
+}
+
+/* Шапка */
+.header {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #00a2ff;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 162, 255, 0.416) 0%,
+    rgba(210, 215, 216, 0.352) 50%,
+    var(--grey-blue) 100%
+  );
+  position: relative;
+  justify-content: center;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: absolute;
+  left: 0;
+  bottom: var(--padding);
+}
+
+.nav__item {
+  height: 300px;
+  width: 100%;
+  max-width: 250px;
+  background-color: #fff;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+  box-shadow: 1px 0px 8px 0px rgba(0, 0, 0, 0.059);
+  gap: 10px;
+}
+
+.nav__item:hover {
+  transform: translateY(-20px);
+}
+
+.nav__item-link {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.nav__item-title {
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.nav__item-desc {
+  opacity: 0.6;
+  text-align: center;
+}
+
+.nav__item-icon {
+  width: 80%;
+  max-height: 50%;
+  object-fit: contain;
+  position: absolute;
+  bottom: 20px;
+}
+
+.so-big {
+  height: 50%;
+  margin-bottom: 5%;
+}
+
+.content__container {
+  flex-grow: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.content__title {
+  font-size: 2.5rem;
+}
+
+.content__desc {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Основа */
+.main, .footer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.main__content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 50%;
+  align-items: center;
+}
+
+.main__desc {
+  font-size: 1.2rem;
+}
+
+.stack {
+  text-align: center;
+}
+
+.stack__ul {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  list-style: none;
+}
+
+.stack__title {
+  opacity: 0.8;
+}
+
+.stack__item {
+  padding: 10px;
+  background-color: #00a2ff8f;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.stack__item:hover {
+  transform: translateY(-2px);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stack__container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.main__vertical {
+  display: flex;
+  position: relative;
+}
+
+/* Портфолио */
+.portfolio {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.portfolio__title {
+  width: 100%;
+  text-align: center;
+}
+
+.portfolio__wall {
+  width: 100%;
+  display: grid;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 10px;
+}
+
+.portfolio__item {
+  height: 270px;
+  background-color: var(--grey-blue);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 1px 0px 8px 0px rgba(0, 0, 0, 0.037);
+  position: relative;
+}
+
+.portfolio__item-title {
+  font-weight: 600;
+  position: absolute;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  display: none;
+  text-align: center;
+  z-index: -1;
+}
+
+.portfolio__item:hover {
+  transform: translateY(-10px);
+}
+
+.portfolio__item-img {
+  width: 100%;
+  height: 270px;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+.portfolio__link {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.portfolio__item:hover {
+  .portfolio__link {
+    background-color: #0000009a;
+  }
+
+  .portfolio__item-title {
+    display: block;
+    z-index: 1;
+  }
+}
+
+/* Контакты */
+.footer {
+  background-color: var(--grey-blue);
+}
+
+.contacts {
+  display: flex;
+  list-style: none;
+}
+
+.messanger {
+  height: 100px;
+  aspect-ratio: 1/1;
+}
