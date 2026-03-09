@@ -1,20 +1,13 @@
 @media (max-width: 768px) {
   .nav {
-    flex-direction: column;
-    display: flex;
-    align-items: center;
+    display: none;
+  }
+
+  .content__container {
     justify-content: center;
-    padding-bottom: 20px;
+  }
 
-    .nav__item-icon {
-      display: none;
-    }
-
-    .nav__item {
-      height: 120px;
-      display: flex;
-      justify-content: center;
-      width: 200px;
-    }
+  .call {
+    border-color: #d2d4d7;
   }
 }
